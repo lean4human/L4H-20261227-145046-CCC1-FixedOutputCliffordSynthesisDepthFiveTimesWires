@@ -9,5 +9,36 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-145046-CCC1-FixedOutputCliffordSynthesisDepthFiveTimesWires",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f90dcc01d8da4e53cc789e3106f49e27daf240845023a79e240c122fabc807a2",
+      "source": {
+        "revision": "e65994796bd4ad1bd47463bac05d81bb432adcbf",
+        "path": "README.md",
+        "sha256": "5baced63cbbcb4661b83ebc98a715622113a42d027b5d53a2b4369d6b6876fad",
+        "authors": [
+          "Timothée Goubault de Brugière",
+          "Ali Javadi-Abhari",
+          "Tristan Cam",
+          "Simon Martiel"
+        ],
+        "locator": "Section 5, paragraph 1, fixed-output Clifford question, page 33",
+        "prior_credit": "Timothée Goubault de Brugière, Ali Javadi-Abhari, Tristan Cam, Simon Martiel, arXiv 2612.39560, version one"
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every $n$-qubit Clifford operator on a line admit a fixed-output implementation with CNOT depth at most $5n$?",
+          "title": "Fixed-output Clifford synthesis on a line at five times the wire count",
+          "value": "The question asks whether the full Clifford group can attain the linear reversible depth guarantee with the output order fixed."
+        },
+        "zh": {
+          "statement": "直线上的每个 $n$ 比特 Clifford 算符能否在输出顺序固定时以至多 $5n$ 的 CNOT 深度实现？",
+          "title": "直线上固定输出的五倍线数深度 Clifford 合成",
+          "value": "该问题要求在输出顺序固定的前提下，为全体 Clifford 算符达到可逆线性电路的深度保证。"
+        }
+      }
+    }
+  }
 }
