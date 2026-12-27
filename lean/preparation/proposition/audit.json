@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The one-wire case has no entangling gate. A final nontrivial wire permutation is neither a free operation nor an unchanged tableau.",
+      "clause": "claim-1",
+      "conclusion": "The final circuit has the original target matrix and depth at most five times its wire count.",
+      "definitions": "The matrix indices carry the fixed wire names in both the X and Z coordinates throughout the circuit.",
+      "dependencies": "Uses the same synthesis relation as the six-times theorem and changes only the depth bound.",
+      "hypotheses": "Adjacent gates and pairwise-disjoint supports apply at every counted layer. Local Clifford gates may interleave freely.",
+      "nonvacuity": "The model covers every local operator and contains nonlocal CNOT examples with two wires.",
+      "quantifiers": "The universal quantifiers range over positive wire counts and all binary symplectic matrices of that size.",
+      "scope_and_credit": "All four authors are credited with the open question in the first conclusion paragraph on page 33.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b7e3f86f7a30dc82c989cf5566c4f9c55603197e6332e203d03d1ea816da3c67",
+  "repository": "lean4human/L4H-20261227-145046-CCC1-FixedOutputCliffordSynthesisDepthFiveTimesWires",
+  "reviewer_operation": "site-review-ACIwGcER48RWW1bRVra_Zkp03YPmfsJf11aR1Wk_P-E",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The selected conclusion asks for depth five times the wire count for every complete Clifford operator on a nearest-neighbour line. The Lean statement takes arbitrary symplectic tableaux with positive size and reconstructs them with equality. No permutation is applied to the final tableau. Only disjoint adjacent CNOT layers are counted and free local gates preserve the depth convention. This retains the conditions required by the open question.",
+  "source_digest": "5baced63cbbcb4661b83ebc98a715622113a42d027b5d53a2b4369d6b6876fad",
+  "target_id": "proposition"
+}
